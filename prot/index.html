@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="John Joshua Almedilla's portfolio website with personal details and social media links."
+  >
+  <title>John Joshua Almedilla Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">John Joshua<span>Portfolio</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menu
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">2nd Year College Student</p>
+        <h1>I'm John Joshua Almedilla and this is my portfolio.</h1>
+        <p class="hero-text">
+          I am a 2nd year college student building my skills in web design and front-end development.
+          This website introduces who I am, what I do, and where you can connect with me online.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View Work</a>
+          <a class="button button-secondary" href="#contact">Contact Me</a>
+          <div class="social-links" aria-label="Social media links">
+            <a
+              class="icon-link"
+              href="https://www.facebook.com/share/1Ag54EF7Ny/?mibextid=wwXIfr"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13.5 22v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.2-1.6 1.6-1.6H16.8V4.1c-.3 0-1.2-.1-2.4-.1-2.4 0-4 1.5-4 4.3v2.4H7.8v3.2h2.6V22h3.1Z"/>
+              </svg>
+              <span class="visually-hidden">Facebook</span>
+            </a>
+            <a
+              class="icon-link"
+              href="https://www.tiktok.com/@alms_josh?_r=1&_t=ZS-94dK47FZBK5"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14.8 3c.3 1.8 1.4 3.2 3.1 4 .9.4 1.8.6 2.7.6v3.1c-1 0-2-.2-3-.6v5.6c0 3.3-2.6 5.8-5.9 5.8S5.8 19 5.8 15.8 8.4 10 11.7 10c.3 0 .6 0 .9.1v3.2c-.3-.1-.6-.2-.9-.2-1.5 0-2.7 1.2-2.7 2.7s1.2 2.8 2.7 2.8 2.8-1.2 2.8-2.8V3h3.1Z"/>
+              </svg>
+              <span class="visually-hidden">TikTok</span>
+            </a>
+          </div>
+        </div>
+        <dl class="hero-stats" aria-label="Highlights">
+          <div>
+            <dt>2nd</dt>
+            <dd>Year college</dd>
+          </div>
+          <div>
+            <dt>HTML</dt>
+            <dd>Structure and content</dd>
+          </div>
+          <div>
+            <dt>CSS</dt>
+            <dd>Responsive styling</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-panel">
+        <div class="profile-card">
+          <p class="card-label">Current focus</p>
+          <h2>Learning, building, and improving my front-end development skills.</h2>
+          <ul class="profile-list">
+            <li>Student portfolio projects</li>
+            <li>Responsive web page layouts</li>
+            <li>HTML, CSS, and JavaScript practice</li>
+          </ul>
+        </div>
+        <div class="floating-note note-top">Based in Manila</div>
+        <div class="floating-note note-bottom">Open to collaborations</div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>Student developer with a growing interest in modern web design.</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>Who I Am</h3>
+          <p>
+            My name is John Joshua Almedilla, and I am currently a 2nd year college student exploring
+            web development and digital design.
+          </p>
+        </article>
+        <article class="about-card">
+          <h3>How I Work</h3>
+          <p>
+            I focus on learning by building projects, improving my coding skills, and creating websites
+            that work well on both desktop and mobile devices.
+          </p>
+        </article>
+        <article class="about-card">
+          <h3>What I Use</h3>
+          <p>
+            I use HTML, CSS, and JavaScript to create clean interfaces while continuing to expand my
+            knowledge through hands-on practice.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work and concept builds.</h2>
+        </div>
+        <div class="filter-group" aria-label="Project filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="web">Web</button>
+          <button class="filter-button" type="button" data-filter="branding">Branding</button>
+          <button class="filter-button" type="button" data-filter="ui">UI</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-category="web">
+          <p class="project-tag">Web</p>
+          <h3>Student Portfolio Site</h3>
+          <p>A personal portfolio website designed to present my profile, skills, and online presence.</p>
+          <a href="#contact">Contact Me</a>
+        </article>
+        <article class="project-card" data-category="branding">
+          <p class="project-tag">Branding</p>
+          <h3>Personal Identity Concept</h3>
+          <p>A visual direction focused on simple presentation, clear layout, and personal branding.</p>
+          <a href="#contact">Discuss Ideas</a>
+        </article>
+        <article class="project-card" data-category="ui">
+          <p class="project-tag">UI</p>
+          <h3>Dashboard Practice Layout</h3>
+          <p>An interface concept created to practice spacing, hierarchy, and responsive design.</p>
+          <a href="#contact">See More</a>
+        </article>
+        <article class="project-card" data-category="web">
+          <p class="project-tag">Web</p>
+          <h3>Responsive Class Project</h3>
+          <p>A mobile-friendly web layout made to strengthen my front-end coding and design workflow.</p>
+          <a href="#contact">Start a Conversation</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">Services</p>
+        <h2>Skills and work I am currently developing.</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <span>01</span>
+          <h3>Portfolio Website</h3>
+          <p>Personal portfolio pages with clear structure, custom styling, and responsive design.</p>
+        </article>
+        <article class="service-card">
+          <span>02</span>
+          <h3>Landing Page Design</h3>
+          <p>Simple landing pages for school work, personal brands, or practice projects.</p>
+        </article>
+        <article class="service-card">
+          <span>03</span>
+          <h3>UI Practice Builds</h3>
+          <p>Layout and interface exercises that improve visual hierarchy and coding consistency.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-panel">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch or connect with me through my social accounts.</h2>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com">
+          </label>
+          <label>
+            Project Type
+            <select name="project-type">
+              <option>Portfolio Website</option>
+              <option>School Project</option>
+              <option>Collaboration</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me about your project"></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>John Joshua Almedilla</p>
+    <a href="#home">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
